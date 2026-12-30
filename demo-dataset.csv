@@ -1,0 +1,6 @@
+ID,FirstName,LastName,Email,Department,Role,Salary,JoinDate
+1,Aarav,Patel,aarav.patel@example.com,Engineering,Software Engineer,75000,2023-01-15
+2,Diya,Shah,diya.shah@example.com,Marketing,Product Manager,82000,2022-05-10
+3,Rohan,Verma,rohan.verma@example.com,Sales,Account Executive,68000,2024-03-01
+4,Ananya,Iyer,ananya.iyer@example.com,Human Resources,HR Specialist,60000,2021-11-20
+5,Kabir,Mehta,kabir.mehta@example.com,Engineering,DevOps Lead,95000,2020-08-12
